@@ -41,8 +41,8 @@ API url that is used to notify the indexer of an obfuscated release.
 
 The following tokens will be replaced by specific values:
 
-{0} by the obfuscated name of the file/folder
-{1} by the original name of the file/folder
+{0} by the obfuscated name of the file/folder  
+{1} by the original name of the file/folder  
 ${ApiKey} by the value specified in the ApiKey setting (see above)
 
 ### SearchUrl
@@ -50,6 +50,6 @@ API url that is used to search the indexer.
 
 The following tokens will be replaced by specific values:
 
-{0} by the search query (the original name of the file/folder)
-{1} by the age + 1 of the post in days (to limit to recent results only)
+{0} by the search query (the original name of the file/folder)  
+{1} by the age + 1 of the post in days (to limit to recent results only)  
 ${ApiKey} by the value specified in the ApiKey setting (see above)
