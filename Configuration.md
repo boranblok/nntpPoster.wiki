@@ -3,7 +3,7 @@ To configure the application make a copy of the `readme.txt` in the `userconf` f
 
 This file comes preconfigured with most values set to a sensible default, but some settings will have to be changed in order to be able to use the application.
 
-Once the settings here have been modified to your liking go to the [Watchfolder-Configuration](wachfolder-configuration) page to set up watchfolders.
+Once the settings here have been modified to your liking go to the [Watchfolder Configuration](Watchfolder-Configuration) page to set up watchfolders.
 
 For more advanced info you can check out the [Advanced Configuration](advanced-configuration) page.
 
