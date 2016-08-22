@@ -23,18 +23,24 @@ The port of your newshost you want to upload to usually 80 or 119 for non ssl an
 Your username of the newshost provider
 
 ### Password
-
 Your password of the newshost provider
 
 ### UseSSL
-
 Wether or not to use SSL. Only enable this on actual SSL ports. Using SSL over port 80 or 119 will not work.
 
 ### MaxConnectionCount
-
 How many simultaneous connections to keep open to usenet. Do not set this too high because then the active connections will run out of things to upload and timeout causing a new connection to be opened on a subsequent request.
 
 If you see warnings like this in your log lower this number:
 
     WARN  nntpPoster.PostingThread - Posting thread is starved, reduce threads to make more optimal use of resources.
     DEBUG nntpPoster.PostingThread - Disposing client because of empty queue.
+
+## Indexer Section
+This section contains all the information required to notify the indexer of a new upload and verify wether or not an upload succeeded.
+
+### ApiKey
+A shortcut that allows you to specify your api key in one place, use ${ApiKey} elsewhere in your configuration settings and it will be replaced by the value you configure here.
+
+### ObfuscatedNotificationUrl
+API url that is used to notify the indexer of an obfuscated release.
