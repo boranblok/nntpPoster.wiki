@@ -35,5 +35,6 @@ Wether or not to use SSL. Only enable this on actual SSL ports. Using SSL over p
 How many simultaneous connections to keep open to usenet. Do not set this too high because then the active connections will run out of things to upload and timeout causing a new connection to be opened on a subsequent request.
 
 If you see warnings like this in your log lower this number:
+
     WARN  nntpPoster.PostingThread - Posting thread is starved, reduce threads to make more optimal use of resources.
     DEBUG nntpPoster.PostingThread - Disposing client because of empty queue.
