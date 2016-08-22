@@ -30,4 +30,4 @@ The application requires the **mono-complete** package to be installed from the 
 
 Download the latest release from [here](https://github.com/boranblok/nntpPoster/releases) and unzip it where you want to run the application from.
 
-For configration check out the configuration page on the wiki. (TODO: Link)
+For configration check out the [configuration](configuration) page.
