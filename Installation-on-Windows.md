@@ -23,4 +23,4 @@ Unzip this somewhere appropriate so you can refer to it later when configuring t
 
 Download the latest release from [here](https://github.com/boranblok/nntpPoster/releases) and unzip it where you want to run the application from.
 
-For configration check out the configuration page on the wiki. (TODO: Link)
+For configration check out the [configuration](configuration) page.
