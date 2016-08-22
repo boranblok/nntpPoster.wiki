@@ -19,3 +19,8 @@ Download and install the latest version of winrar from the [WinRar download page
 Download the latest release of the par2 cmmandline utilty from [the SourceForge page](http://sourceforge.net/projects/parchive/files/par2cmdline/0.4/).
 Unzip this somewhere appropriate so you can refer to it later when configuring the application.
 
+## Install the nntpPoster
+
+Download the latest release from [here](https://github.com/boranblok/nntpPoster/releases) and unzip it where you want to run the application from.
+
+For configration check out the configuration page on the wiki. (TODO: Link)
