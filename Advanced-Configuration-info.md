@@ -21,7 +21,7 @@ For all boolean values the strings no, No, NO, false, False and FALSE false can 
 ## OS differences
 Configuration is identical on linux and windows, however paths are configured in the local OS way. (C:\Folder name\etc on windows /mnt/drive/etc on linux)
 
-Relative paths can use both forward and bacward slashes **and should not begin with a / as this would indicate a start from the root of the drive.**
+Relative paths can use both forward and backward slashes **and should not begin with a / as this would indicate a start from the root of the drive.**
 
 ## Configuration structure
 
