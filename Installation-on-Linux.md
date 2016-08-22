@@ -1,5 +1,8 @@
 # Installation on linux
 
+Remark: this guide was written for Debian and derivates (Ubuntu, Mint, ...)  
+Feel free to modify/add for different linux variants.
+
 ## Install prerequisites
 
 ### The latest version of mono
@@ -14,6 +17,11 @@ The application requires the **mono-complete** package to be installed from the 
 
 ### Rar commandline utility
 
-On Debian and derivates (Ubuntu, Mint, ...)
-
     sudo apt-get install rar
+(This requires the non-free repositories to be enabled)
+
+### Par2 commandline utility
+
+    sudo apt-get install par2
+
+**or** follow [this guide](http://www.htpcguides.com/install-par2-multicore-sabnzbd-debian-ubuntu-linux/) to install multicore par2
