@@ -30,3 +30,21 @@ The configuration of the application is structured in a hierarchical way. The ap
 All modifications to this base configuration can be place into the `userconf` subfolder all ini files in this folder will be loaded on top of the base configuration with a later file overwriting settings loaded earlier.
 
 This means if `conf\default.ini` has `setting = 1` and `userconf\10-mySettings.ini` has `setting = 2` and `userconf\20-otherSettings.ini` has `setting = 3` the value of the setting used by the application will be 3 as this was the last file that has loaded.
+
+### Wathfolders
+
+The watchfolders configuration is done with separate files for each folder configuration here the `ShortName` setting is crucuial as this defines what ini files overrides what.
+
+For instance if the file `conf\watchfolders\default.ini` has these contents:
+    ShortName = a
+    Setting = 1
+
+And the file `userconfig\watchfolders\default.ini` has these contents:
+    ShortName = a
+    Setting = 2
+
+And the file `userconfig\watchfolders\myFolder.ini` has these contents:
+    ShortName = b
+    Setting = 3
+
+There will be two watch folders active, a with Setting value of 2 and b with setting value of 3.
