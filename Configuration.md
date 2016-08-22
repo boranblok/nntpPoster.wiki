@@ -1,5 +1,23 @@
 # Configuration
 
+## Configuration parameters
+
+The configuration is done via ini files that can have different parameters.
+
+### Text
+
+For parameters containing text there is always the possibility of using quotes to contain the value. Sometimes this is reqired if the parameter starts with a space.
+
+This means that `parameter = value` is equal to `parameter="value"` but `parameter2= value2` is not equal to `parameter2=" value2"` as the latter contains an extra space in front.
+
+### Numerical values
+
+For numerical values any valid 32 bit integer value is supported. However be weary most of the time setting values in here that are very high or very low can have unintended consequences.
+
+### Boolean values
+
+For all boolean values the strings no, No, NO, false, False and FALSE false can be used for false and yes, Yes, YES, true, True and TRUE can be used for true.
+
 ## OS differences
 Configuration is identical on linux and windows, however paths are configured in the local OS way. (C:\Folder name\etc on windows /mnt/drive/etc on linux)
 
