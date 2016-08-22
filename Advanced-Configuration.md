@@ -1,4 +1,4 @@
-# advanced Configuration info
+# Advanced Configuration info
 
 ## Configuration parameters
 
