@@ -3,6 +3,8 @@ To configure the application make a copy of the `readme.txt` in the `userconf` f
 
 This file comes preconfigured with most values set to a sensible default, but some settings will have to be changed in order to be able to use the application.
 
+Once the settings here have been modified to your liking go to the [watchfolder configuration](wachfolderconfiguration) page to set up watchfolders.
+
 # Settings
 ## NewsHost Section
 This section contains all info about the newshost provider where you want to post to. **be aware not all newhost providers allow uploads, be sure this is possible before buying access**.
