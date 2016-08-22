@@ -25,3 +25,9 @@ The application requires the **mono-complete** package to be installed from the 
     sudo apt-get install par2
 
 **or** follow [this guide](http://www.htpcguides.com/install-par2-multicore-sabnzbd-debian-ubuntu-linux/) to install multicore par2
+
+## Install the nntpPoster
+
+Download the latest release from [here](https://github.com/boranblok/nntpPoster/releases) and unzip it where you want to run the application from.
+
+For configration check out the configuration page on the wiki. (TODO: Link)
