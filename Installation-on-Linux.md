@@ -31,3 +31,22 @@ The application requires the **mono-complete** package to be installed from the 
 Download the latest release from [here](https://github.com/boranblok/nntpPoster/releases) and unzip it where you want to run the application from.
 
 For configration check out the [configuration](configuration) page.
+
+## Automatically starting at boot
+
+There are two included methods the service can start at boot. An init.d script and a systemd script. Which one you use is up to personal preference/distro limits.
+
+### Starting with the init.d method
+
+To set this up copy or link the `init.d.sh` script from the application folder to `/etc/init.d/`.
+**Rename the file or symlink to `nntpPoster`**
+Make this file executable and change ownership and group ownership to root.
+  
+Ensure this file is in unix format and not dos format, use dos2unix if required. (older releases had wrong encoding, newer versions should have fixed this)
+
+Modify the parameters `APPROOT` and `RUN_AS` as required, no further changes should be made.
+
+After this execute the following statements to ensure startup at boot:
+
+    sudo update-rc.d nntpPoster defaults
+    sudo update-rc.d nntpPoster enable
