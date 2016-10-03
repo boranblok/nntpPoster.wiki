@@ -24,3 +24,13 @@ Unzip this somewhere appropriate so you can refer to it later when configuring t
 Download the latest release from [here](https://github.com/boranblok/nntpPoster/releases) and unzip it where you want to run the application from.
 
 For configration check out the [configuration](configuration) page.
+
+## Installing as a service
+
+On windows you can start the `nntpAutoposter.exe` as a console application. But it is more likely you will want to run it as a service.
+
+To install the service run the `InstallService.cmd` file. This will install the service as a windows service.
+
+To uninstall the service run `UninstallService.cmd`
+
+If you ever want to move the application to another location please run uninstall first before moving, and run install afterwards. No settings are lost by this.
