@@ -33,4 +33,6 @@ To install the service run the `InstallService.cmd` file. This will install the 
 
 To uninstall the service run `UninstallService.cmd`
 
+You might want to change the account under which this service runs. If so ensure the account has sufficient permissions on the watch, backup, working, nzb and logging folders.
+
 If you ever want to move the application to another location please run uninstall first before moving, and run install afterwards. No settings are lost by this.
