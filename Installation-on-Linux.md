@@ -50,3 +50,13 @@ After this execute the following statements to ensure startup at boot:
 
     sudo update-rc.d nntpPoster defaults
     sudo update-rc.d nntpPoster enable
+
+### Starting with the systemd method
+
+Modify the systemd.service file: 
+ * Change the paths to the application path.
+ * Modify the executing user and group
+
+copy or link to /lib/systemd/system/nntpPoster.service
+
+execute the following command: `systemctl enable nntpPoster`
