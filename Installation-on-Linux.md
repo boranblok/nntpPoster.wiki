@@ -48,6 +48,8 @@ Modify the parameters `APPROOT` and `RUN_AS` as required, no further changes sho
 
 After this execute the following statements to ensure startup at boot:
 
+    mv init.d.sh /etc/init.d/nntpPoster
+    chmod +x /etc/init.d/nntpPoster
     sudo update-rc.d nntpPoster defaults
     sudo update-rc.d nntpPoster enable
 
