@@ -16,7 +16,7 @@ Download and install the latest version of winrar from the [WinRar download page
 
 ### Par2 commandline utility
 
-Download the latest release of the par2 cmmandline utilty from [the SourceForge page](http://sourceforge.net/projects/parchive/files/par2cmdline/0.4/).
+Download the latest release of the par2 cmmandline utilty from [the GitHub page](https://github.com/Parchive/par2cmdline/).
 Unzip this somewhere appropriate so you can refer to it later when configuring the application.
 
 ## Install the nntpPoster
