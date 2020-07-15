@@ -8,7 +8,7 @@ The nntpPoster is a .Net 4.5 Application and requires at least this version of t
 
 For windows 7 you need to install/upgrade the version of the .Net framework that came with the OS.
 
-Use the [.Net 4.6.2 web installer](https://www.microsoft.com/en-us/download/details.aspx?id=53345) to upgrade or install the latest version of the .Net framework.
+Use the [.Net 4.7.1 web installer](https://www.microsoft.com/en-us/download/details.aspx?id=56115) to upgrade or install the latest version of the .Net framework.
 
 ### Rar commandline utility
 
